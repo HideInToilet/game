@@ -1,6 +1,6 @@
 # Walking Skeleton — Project Forgewild
 
-**Phase:** 1  
+**Phase:** 1
 **Generated:** 2026-08-29
 
 ## Capability Proven End-to-End

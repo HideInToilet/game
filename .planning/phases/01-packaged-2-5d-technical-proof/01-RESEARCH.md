@@ -1,7 +1,7 @@
 # Phase 1 Research: Packaged 2.5D Technical Proof
 
-**Researched:** 2026-08-29  
-**Status:** Complete  
+**Researched:** 2026-08-29
+**Status:** Complete
 **Confidence:** High for the engine/toolchain and gameplay-framework choices; medium for initial feel values until hands-on tuning
 
 ## Research Question
@@ -202,5 +202,5 @@ No credentials, network listeners, user data, or save-file parsing are introduce
 
 ---
 
-*Phase: 01-packaged-2-5d-technical-proof*  
+*Phase: 01-packaged-2-5d-technical-proof*
 *Research completed: 2026-08-29*
