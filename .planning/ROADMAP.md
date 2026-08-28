@@ -32,8 +32,13 @@ The vertical-slice roadmap grows one continuously playable Windows build. It beg
 **Plans:** 3 plans
 
 Plans:
+**Wave 1**
 - [ ] 01-01: Bootstrap Unreal 5.8 C++ project, Git LFS policy, generated-file exclusions, and clean-build documentation.
+
+**Wave 2** *(blocked on Wave 1 completion)*
 - [ ] 01-02: Implement plane-constrained character movement, side-view camera, and Enhanced Input actions.
+
+**Wave 3** *(blocked on Wave 2 completion)*
 - [ ] 01-03: Implement mouse-to-plane targeting, target feedback, automated smoke coverage, and first packaged build.
 
 ### Phase 2: Mine, Collect, and Build
