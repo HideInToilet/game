@@ -3,8 +3,8 @@
 > **Audit trail only.** Do not use as input to planning, research, or execution agents.
 > Decisions are captured in CONTEXT.md — this log preserves the alternatives considered.
 
-**Date:** 2026-08-29  
-**Phase:** 1-Packaged 2.5D Technical Proof  
+**Date:** 2026-08-29
+**Phase:** 1-Packaged 2.5D Technical Proof
 **Areas discussed:** Character movement feel, camera language, mouse targeting feedback, prototype visual finish
 
 ---
@@ -18,7 +18,7 @@
 | Agile | Responsive movement suited to exploration and platforming | ✓ |
 | Weighty | Stronger momentum and longer commitment | |
 
-**User's choice:** Agile.  
+**User's choice:** Agile.
 **Notes:** Feel-critical values should remain easy to tune after playtesting.
 
 ### Ground Acceleration and Stopping
@@ -29,7 +29,7 @@
 | Instant response | Full speed and full stop immediately | |
 | Momentum movement | Longer acceleration and braking distance | |
 
-**User's choice:** Rapid progressive.  
+**User's choice:** Rapid progressive.
 **Notes:** Preserve visual weight without weakening input response.
 
 ### Air Control
@@ -40,7 +40,7 @@
 | Fully free | Air movement nearly identical to ground control | |
 | Limited control | Jump direction largely committed at takeoff | |
 
-**User's choice:** Strong control.  
+**User's choice:** Strong control.
 **Notes:** Supports exploration, building, and later platform traversal.
 
 ### Jump Forgiveness
@@ -51,7 +51,7 @@
 | Fixed plus forgiveness | One jump height with timing assists | |
 | Fixed strict | One jump height without timing assists | |
 
-**User's choice:** Use the recommended option.  
+**User's choice:** Use the recommended option.
 **Notes:** User approved recommended defaults and will revise after hands-on play.
 
 ---
@@ -64,7 +64,7 @@
 | Orthographic diorama | Flat scale and minimal perspective depth | |
 | Free dynamic camera | Larger rotation and zoom changes | |
 
-**User's choice:** Reference Split Fiction's camera language.  
+**User's choice:** Reference Split Fiction's camera language.
 **Notes:** Adapt cinematic perspective and layered composition to a stable side-view gameplay plane.
 
 ---
@@ -77,7 +77,7 @@
 | Cursor-only | Screen cursor without explicit world reticle | |
 | Free-depth ray target | Select arbitrary scene depth | |
 
-**User's choice:** Delegated to the agent's recommendation.  
+**User's choice:** Delegated to the agent's recommendation.
 **Notes:** Target resolution must remain unambiguous despite perspective depth.
 
 ---
@@ -90,7 +90,7 @@
 | Pure graybox | Functional geometry only | |
 | Production art pass | Broad final-quality assets during Phase 1 | |
 
-**User's choice:** Delegated to the agent's recommendation.  
+**User's choice:** Delegated to the agent's recommendation.
 **Notes:** Production visual work remains in Phase 6.
 
 ## the agent's Discretion
@@ -102,4 +102,3 @@
 ## Deferred Ideas
 
 None.
-

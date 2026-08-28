@@ -20,13 +20,13 @@ progress:
 
 See: .planning/PROJECT.md (updated 2026-08-29)
 
-**Core value:** Players should feel that exploration matters because every ecological material and ancient component can change how the tools and weapons they assemble behave.  
+**Core value:** Players should feel that exploration matters because every ecological material and ancient component can change how the tools and weapons they assemble behave.
 **Current focus:** Phase 1 — Packaged 2.5D Technical Proof
 
 ## Current Position
 
-Phase: 1 of 6 (Packaged 2.5D Technical Proof)  
-Plan: 0 of 3 in current phase  
+Phase: 1 of 6 (Packaged 2.5D Technical Proof)
+Plan: 0 of 3 in current phase
 Status: Ready to execute
 Last activity: 2026-08-28 -- Phase 1 planning complete
 

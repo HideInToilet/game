@@ -1,6 +1,6 @@
 # Phase 1: Packaged 2.5D Technical Proof - Context
 
-**Gathered:** 2026-08-29  
+**Gathered:** 2026-08-29
 **Status:** Ready for planning
 
 <domain>
@@ -111,6 +111,5 @@ None — discussion stayed within the Phase 1 boundary.
 
 ---
 
-*Phase: 1-Packaged 2.5D Technical Proof*  
+*Phase: 1-Packaged 2.5D Technical Proof*
 *Context gathered: 2026-08-29*
-
