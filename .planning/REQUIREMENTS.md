@@ -129,17 +129,51 @@
 
 ## Traceability
 
-Traceability is populated during roadmap creation.
-
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| FND-01 | TBD | Pending |
+| FND-01 | Phase 1 | Pending |
+| FND-02 | Phase 1 | Pending |
+| FND-03 | Phase 1 | Pending |
+| MOVE-01 | Phase 1 | Pending |
+| MOVE-02 | Phase 1 | Pending |
+| MOVE-03 | Phase 1 | Pending |
+| WRLD-02 | Phase 2 | Pending |
+| WRLD-03 | Phase 2 | Pending |
+| WRLD-04 | Phase 2 | Pending |
+| INV-01 | Phase 2 | Pending |
+| INV-02 | Phase 2 | Pending |
+| INV-03 | Phase 2 | Pending |
+| ARCH-01 | Phase 2 | Pending |
+| ARCH-02 | Phase 2 | Pending |
+| EQP-01 | Phase 3 | Pending |
+| EQP-02 | Phase 3 | Pending |
+| EQP-03 | Phase 3 | Pending |
+| EQP-04 | Phase 3 | Pending |
+| EQP-05 | Phase 3 | Pending |
+| EQP-06 | Phase 3 | Pending |
+| EQP-07 | Phase 3 | Pending |
+| WRLD-01 | Phase 4 | Pending |
+| WRLD-05 | Phase 4 | Pending |
+| CMB-01 | Phase 4 | Pending |
+| CMB-02 | Phase 4 | Pending |
+| CMB-03 | Phase 4 | Pending |
+| CMB-04 | Phase 4 | Pending |
+| PRES-03 | Phase 4 | Pending |
+| SAVE-01 | Phase 5 | Pending |
+| SAVE-02 | Phase 5 | Pending |
+| SAVE-03 | Phase 5 | Pending |
+| SAVE-04 | Phase 5 | Pending |
+| ARCH-03 | Phase 5 | Pending |
+| PRES-01 | Phase 6 | Pending |
+| PRES-02 | Phase 6 | Pending |
+| PRES-04 | Phase 6 | Pending |
+| PRES-05 | Phase 6 | Pending |
 
 **Coverage:**
 - v1 requirements: 37 total
-- Mapped to phases: 0
-- Unmapped: 37
+- Mapped to phases: 37
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-08-29*  
-*Last updated: 2026-08-29 after initial definition*
+*Last updated: 2026-08-29 after roadmap creation*
