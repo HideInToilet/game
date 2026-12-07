@@ -26,7 +26,7 @@ If the engine is installed elsewhere, define `FORGEWILD_UE_ROOT` as the director
 ## Clean Checkout
 
 ```powershell
-git clone git@github.com:liylei666-hub/game.git D:\CodexProjects\游戏
+git clone git@github.com:HideInToilet/game.git D:\CodexProjects\游戏
 Set-Location D:\CodexProjects\游戏
 git lfs install
 git lfs pull

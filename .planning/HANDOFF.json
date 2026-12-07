@@ -59,13 +59,7 @@
       "phase": "01"
     }
   ],
-  "uncommitted_files": [
-    ".planning/STATE.md",
-    ".vsconfig",
-    "Docs/SETUP.md",
-    "Scripts/Resolve-UnrealEngine.ps1",
-    "Scripts/VerifyToolchain.ps1"
-  ],
+  "uncommitted_files": [],
   "next_action": "Confirm C: has adequate free space, install UE 5.8 to D:\\Epic Games\\UE_5.8, then run Scripts/VerifyToolchain.ps1 and finish Plan 01-01 Task 1.",
-  "context_notes": "Do not mark Task 1 complete until every VerifyToolchain row passes. The repository files are intentionally uncommitted because the atomic task acceptance gate has not passed."
+  "context_notes": "Do not mark Task 1 complete until every VerifyToolchain row passes. The toolchain contract, scripts, and setup docs were committed in a0054da; UE 5.8 installation remains pending."
 }
